@@ -1,3 +1,3 @@
-# Bob Standard Library
+# Bob C
 
-Unopinionated plugins for building common things with Bob.
+A plugin to build C programs and libraries with Bob.
