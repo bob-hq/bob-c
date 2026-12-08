@@ -63,12 +63,12 @@ _bundle_objects: ScopedValue[list[RuleInput.Type]] = ScopedValue([])
 class Bundle:
     """A bundle that can be used to create dependent binaries and libraries."""
 
-    objects: list[RuleInput.Type] = field(default_factory=list)
-    ldlibs: list[RuleInput.Type] = field(default_factory=list)
-    order_only: list[RuleInput.Type] = field(default_factory=list)
-    cflags: list[str] = field(default_factory=list)
-    asflags: list[str] = field(default_factory=list)
-    ldflags: list[str] = field(default_factory=list)
+    objects: list[RuleInput.Type] = field(default_factory=list[RuleInput.Type])
+    ldlibs: list[RuleInput.Type] = field(default_factory=list[RuleInput.Type])
+    order_only: list[RuleInput.Type] = field(default_factory=list[RuleInput.Type])
+    cflags: list[str] = field(default_factory=list[str])
+    asflags: list[str] = field(default_factory=list[str])
+    ldflags: list[str] = field(default_factory=list[str])
 
     def __add__(self, other: "Bundle") -> "Bundle":
         return Bundle(

@@ -12,3 +12,9 @@ repos:
             language: python
             types_or: [python, pyi]
             pass_filenames: false
+          - id: pyright
+            name: pyright
+            entry: uv run pyright
+            language: python
+            types_or: [python, pyi]
+            pass_filenames: false
