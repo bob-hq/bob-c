@@ -1,6 +1,6 @@
 [project]
 name = "bob-c"
-version = "0.2.5"
+version = "0.2.6"
 description = "Unopinionated plugin for building C with Bob."
 readme = "README.md"
 requires-python = ">=3.10"
