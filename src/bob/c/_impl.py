@@ -1,6 +1,6 @@
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Callable
 
 from bob.prelude import *
 
@@ -332,30 +332,30 @@ p.close()
 
 
 __all__ = [
-    "cc",
-    "asm",
-    "ld",
-    "ar",
-    "ccbin",
-    "asbin",
-    "ldbin",
-    "arbin",
-    "default_cc",
-    "default_asm",
-    "default_ld",
-    "default_ar",
-    "cflags",
-    "asflags",
-    "ldflags",
-    "arflags",
-    "ldlibs",
     "Bundle",
-    "object",
+    "add_bundles",
+    "add_include_path",
+    "ar",
+    "arbin",
+    "arflags",
+    "asbin",
+    "asflags",
+    "asm",
     "binary",
+    "cc",
+    "ccbin",
+    "cflags",
+    "default_ar",
+    "default_asm",
+    "default_cc",
+    "default_ld",
+    "ld",
+    "ldbin",
+    "ldflags",
+    "ldlibs",
+    "object",
+    "objects",
     "static_library",
     "static_library_bundle",
     "toolchain",
-    "add_include_path",
-    "add_bundles",
-    "objects",
 ]
